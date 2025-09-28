@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Crypto Token</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/dogspaceXX.png">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/mobile.css">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous">
+    </script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        #about {
+            min-height: 100vh;
+            background-image: url("assets/images/Untitle.jpg");
+            background-size: 100% 100%;
+        }
+        .about-box {
+            background: rgb(2, 193, 233);
+            background: linear-gradient(90deg, #0162F7 30%, hsl(194, 100%, 40%) 100%);
+            height: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .about-box img {
+            height: 350px;
+        }
+        .img-container {
+            background: rgb(0, 118, 179);
+            background: linear-gradient(0deg, rgba(0, 118, 179, 1) 0%, rgba(8, 52, 103, 1) 25%, rgba(5, 20, 55, 1) 66%);
+            border-radius: 1020px;
+            padding: 30px;
+            width: fit-content;
+            margin: 0 auto;
+            margin-top: -100px;
+        }
+        .about-box:hover {
+            transform: translateY(-20px);
+            transition: 0.2s ease !important;
+            transition-delay: 0s !important;
+            cursor: pointer;
+        }
+        #alert {
+            left:40%;
+        }
+        @media only screen and (max-width:991px) {
+            #alert {
+            left:25%;
+        } 
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light justify-content-between py-3 position-absolute" id="header">
+            <a class="navbar-brand text-light" href="#">
+                <img src="assets/images/dogspaceXX.png" alt="" class="logo-img">
+                <h5 class="mb-0 d-inline-block" style="font-weight: 600; font-size: 22px;">Crypto token</h5>
+            </a>
+            <button class="navbar-toggler text-light" type="button" data-toggle="collapse" data-target="#navbarText"
+                aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon text-light"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText" style="flex-grow: 0;">
+                <ul class="navbar-nav mr-auto flex-wrap">
+                    <li class="nav-item">
+                        <a class="nav-link" id="why-me" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="offers" href="#tokenomics">Tokenomics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="offers" href="#section-3">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="work-process" href="#section-4">Roadmap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="" href="#section-5">How To Buy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="projects" href="#section-6">Socials
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="" href="assets/whitepaper.pdf" target="_blank">Whitepaper</a>
+                    </li>
+                    <li
+                        class="nav-item d-flex align-items-center justify-content-center mt-2 mt-lg-0 d-inline-block d-lg-none">
+                        <a class="discord-btn btn px-5 ml-0 ml-lg-4 rounded-pill" target="_blank" href="#">Buy Now</a>
+                    </li>
+                </ul>
+
+            </div>
+            <div class="d-none d-lg-flex">
+                <li class="nav-item align-items-center justify-content-center mt-2 mt-lg-0 d-flex">
+                    <a class="discord-btn btn px-5 ml-0 ml-lg-4 rounded-pill" target="_blank" href="#">Buy Now</a>
+                </li>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="position-relative">
+        <div class="bg-hero"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-8 col-lg-6 mx-auto pe-0 pe-lg-5 d-flex justify-content-center flex-column  animated">
+                    <h1 class="main-text mb-0">Meme Coin With A
+                        <br class="d-sm-block d-none">
+                        Vision Dedicated To Space</h1>
+                    <p class="my-4 ">Our token is first unrugpullable memecoin with
+                        autoburn features striking for the moon. </p>
+                    <div class="d-flex justify-content-between flex-wrap flex-sm-nowrap">
+                        <a href="#" target="_blank" class="btn discord-btn rounded-pill btn-1-3 d-block w-50  mr-3">Start Trading</a>
+                        <div
+                            class="d-flex justify-content-center justify-content-sm-between align-items-center flex-wrap flex-sm-nowrap w-100">
+                            <input class="form-control bg-light text-dark rounded-pill border-0"
+                                value="0x314B65d82B7810bFa746Bd3D8f3E0FeDC9409E10" id="CryptoAddress" disabled
+                                style="padding-right: 55px; font-weight:600;">
+                            <a href="#" class="" onclick="copyAdress()">
+                                <img src="assets/images/copy.png"  style="margin-left:-50px;">
+                            </a>
+                            <script>
+                                function copyAdress() {
+                                    var alert = document.getElementById("alert");
+                                    var copyText = document.getElementById("CryptoAddress");
+                                    copyText.select();
+                                    copyText.setSelectionRange(0, 99999);
+                                    navigator.clipboard.writeText(copyText.value);
+                                    alert.style.display = 'block';
+                                }
+                            </script>
+                        </div>
+                    </div>
+                    <p class="text-success pt-3 position-absolute" id="alert">Successfuly copied the text</p>
+                </div>
+                <div class="col-12 col-md-8 col-lg-6">
+                    <img src="assets/images/pngwing.com.png" class="img-fluid d-block ml-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5" style="margin-left: -2px;">
+        <div class="container">
+            <div class="text-center py-5 animated">
+                <hr class="stripe mx-auto">
+                <h1 class="main-text py-2">First NFT , Metaverse & Gaming meme coin</h1>
+                <p style="color: rgba(255, 255, 255, 0.5);">The aim of token  is to bring real world utility to memecoins. We believe memecoins are not shitcoins.</p>
+            </div>
+
+            <div class="row animated">
+                <div class="col-12 col-sm-6 my-2 col-lg-4">
+                    <div class="text-center about-box animated-nodelay animated" style="transition-delay: 0s;">
+                        <img src="assets/images/1.png" class="img-fluid">
+                        <h4 class="py-3">Fast Fork Of Polkadot</h4>
+                        <p class="mb-5">Our developers have been working 12 hours/day to make better version of Polkadot with TPS of 18,900+.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 my-2 col-lg-4" >
+                    <div class="text-center about-box animated-nodelay animated" style="transition-delay: 0.15s;">
+                        <img src="assets/images/2.png" class="img-fluid" style="height:350px">
+                        <h4 class="py-3">Upcoming Mainnet</h4>
+                        <p class="mb-5">We are working really hard on our own mainnet which will be faster and cheaper than Solana with TPS reaching of 40,000+.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 my-2 col-lg-4">
+                    <div class="text-center about-box animated-nodelay animated" style="transition-delay: 0.3s;">
+                        <img src="assets/images/3.png" class="img-fluid">
+                        <h4 class="py-3">Experienced Team</h4>
+                        <p class="mb-5">Crypto token is founded by a former IndoEx worker and  experienced crypto geeks who have created many successful projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tokenomics" style="padding-top: 100px;">
+        <div class="container py-5 position-relative">
+            <div class="animated">
+                <hr class="stripe">
+                <h1 class="py-3">What Are Tokenomics?</h1>
+                <p style="opacity: 0.6;"> These are our special Tokenomics</p>
+            </div>
+            <div class="animated">
+                <div class="tokenomics-box-1 animated-nodelay animated">
+                    <div class="decoration-1"></div>
+                    <div class="tokenomics-box">
+                        <img src="assets/images/green1.png" class="tokenomics-icons">
+                        <h3>20% Marketing</h3>
+                        <p class="py-2">20% of the total token supply will be used for marketing & development.</p>
+                    </div>
+                </div>
+                <div class="tokenomics-box-2 animated-nodelay animated">
+                    <div class="tokenomics-box">
+                        <img src="assets/images/planet3.png" class="tokenomics-icons">
+                        <h3>3% Rewards</h3>
+                        <p class="py-2">3% of every transaction gets redistributed to our hodlers.</p>
+                    </div>
+                </div>
+                <div class="tokenomics-box-3 animated-nodelay animated">
+                    <div class="tokenomics-box">
+                        <img src="assets/images/planet4.png" class="tokenomics-icons">
+                        <h3>2% LP Fee</h3>
+                        <p class="py-2">2% of every transaction gets added to liquidity pool. </p>
+                    </div>
+                </div>
+                <div class="tokenomics-box-4 animated-nodelay animated">
+                    <div class="tokenomics-box">
+                        <img src="assets/images/element8.png" class="tokenomics-icons">
+                        <h3>1% Burn </h3>
+                        <p class="py-2">1% of every transaction gets burned.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-3" class="py-5">
+        <div class="container">
+            <div class="animated">
+                <hr class="stripe mx-auto mb-3">
+                <h1 class="text-center mb-5 pb-4">What Makes Us Special</h1>
+            </div>
+            <div class="row">
+                <div class="col-12 col-sm-6 py-4 px-0 px-sm-5 animated">
+                    <div class="text-center special-box">
+                        <img src="assets/images/planet2.png" class="planet-image" style="width: 220px;">
+                        <div class="planet-shadow planet-shadow-1"></div>
+                        <h2 class="py-2">Unrugpullable</h2>
+                        <p> Our team has been working hard on unrugpullable token to ensure our holders safety and
+                            satisfaction. </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 py-4 px-0 px-sm-5 animated">
+                    <div class="text-center special-box">
+                        <img src="assets/images/planet3.png" class="planet-image">
+                        <div class="planet-shadow planet-shadow-2"></div>
+                        <h2 class="py-2">Antiwhale </h2>
+                        <p>It is too dangerous to have huge whales who dump on you thats why we set limit which 1 wallet
+                            cannot hold more than 2% of supply.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 py-4 px-0 px-sm-5 animated">
+                    <div class="text-center special-box">
+                        <img src="assets/images/planet4.png" class="planet-image">
+                        <div class="planet-shadow planet-shadow-3"></div>
+                        <h2 class="py-2">Antidump</h2>
+                        <p>Nobody likes when someone dumps on you thats why we made system which nobody can affect the
+                            price negativately more than 10%.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 py-4 px-0 px-sm-5 animated">
+                    <div class="text-center special-box">
+                        <img src="assets/images/green1.png" class="planet-image">
+                        <div class="planet-shadow planet-shadow-4"></div>
+                        <h2 class="py-2">Autoburn</h2>
+                        <p>Everyone likes burns thats why we made automatic burn system which burns 1% of token supply
+                            every week [20% in total]. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-4" class="py-5">
+        <div class="pb-5 animated">
+            <hr class="stripe mx-auto mb-3">
+            <h1 class="text-center">Our Roadmap</h1>
+            <p class="col-12 col-sm-6 col-lg-4 col-xl-3 mx-auto text-center py-2"
+                style="color: rgba(255, 255, 255, 0.514);">This is our roadmap</p>
+        </div>
+        <div class="container container-roadmap position-relative py-5 animated">
+            <div class="straight-line"></div>
+            <div class="d-flex ">
+                <div class="roadmap-box ">
+                    <div class="horizontal-line-1"></div>
+                    <div class="animated">
+                        <h4 class="d-block d-sm-none">PHASE 1</h4>
+                        <ul class="p-0 roadmap-list">
+                            <li>Website Launch </li>
+                            <li>Reach 1000+ holders </li>
+                            <li>List On Coinmarketcap</li>
+                            <li>List on Coingecko</li>
+                            <li>Presale</li>
+                            <li>Pancakeswap Listing</li>
+                            <li>Strong Marketing Campaigns and Partnerships</li>
+                            <li>2% of Max Supply burns </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-end ">
+                <div class="roadmap-box">
+                    <div class="horizontal-line-2"></div>
+                    <div class="animated animated-nodelay">
+                        <h4 class="d-block d-sm-none">PHASE 2</h4>
+                        <ul class="p-0 roadmap-list">
+                            <li>Targeted Marketcap (MC) of at least ($5M)</li>
+                            <li>Mainnet</li>
+                            <li>Dapps Launch and NFTs Integration </li>
+                            <li>5% of Max Supply Burns </li>
+                            <li>Influencer Push </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex ">
+                <div class="roadmap-box">
+                    <div class="horizontal-line-3"></div>
+                    <div class="animated animated-nodelay">
+                        <h4 class="d-block d-sm-none">PHASE 3</h4>
+                        <ul class="p-0 roadmap-list">
+                            <li>Targeted Marketcap (MC) of at least ($20M) </li>
+                            <li>Initial Listings on exchanges: {Hotbit, Kucoin, Whitebit & Okex}</li>
+                            <li> Grants Announcements</li>
+                            <li>SPXI (Crypto token ) Staking Portal </li>
+                            <li>SPXI (Crypto token) Decentralized exchange (DEX) </li>
+                            <li>AMA with Top core team of CEX exchanges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-end ">
+                <div class="roadmap-box">
+                    <div class="horizontal-line-4"></div>
+                    <div class="animated animated-nodelay">
+                        <h4 class="d-block d-sm-none">PHASE 4</h4>
+                        <ul class="p-0 roadmap-list">
+                            <li>Targeted Marketcap (MC) of at least ($50M) </li>
+                            <li> Hackathons with prizes </li>
+                            <li> Launch of Crypto token swap </li>
+                            <li>Crypto token NFT Marketplace launch </li>
+                            <li>Core Partnerships with MANA & COTI </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex ">
+                <div class="roadmap-box">
+                    <div class="horizontal-line-5"></div>
+                    <div class="animated animated-nodelay">
+                        <h4 class="d-block d-sm-none">PHASE 5</h4>
+                        <ul class="p-0 roadmap-list">
+                            <li>Targeted Marketcap (MC) of at least ($200M) </li>
+                            <li>SPXI Auction </li>
+                            <li> 1% of Total supply donated to support Elon musk Space Exploration Technologies (Space
+                                X)
+                                with the goal of reducing transportation costs and to enable the colonization of mars
+                            </li>
+                            <li>Partnership with SpaceX </li>
+                            <li>  Festival 2022 </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-5">
+        <div class="container">
+            <div class="banner row text-center animated">
+                <div class="col-12 col-sm-6">
+                    <h2>Be part of our growing community!</h2>
+                </div>
+                <div class="col-12 col-sm-6 text-center">
+                    <a href="#" class="btn discord-btn rounded-pill py-3" target="_blank" style="width: 250px;">Buy now</a>
+                </div>
+            </div>
+            <div class="row py-5 my-5">
+                <div class="py-5 col-12 col-md-6 text-center text-md-left mt-5 position-relative animated"
+                    style="z-index: 9;">
+                    <hr class="stripe my-3 mx-auto mx-md-0">
+                    <h1>How To Buy
+                        <br class="d-none d-sm-block">
+                        <span style="font-weight: 600;">Crypto token</span>
+                    </h1>
+                    <p class="py-3" style="color: rgba(255, 255, 255, 0.507);">
+                        We want to ensure that every single of our fans knows how to buy the Crypto token   token.
+                    </p>
+                </div>
+                <div class="col-12 col-md-6 dog-image">
+                    <div class="bullet"></div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 col-sm-7 animated-nodelay animated">
+                    <div class="bent-stripe"></div>
+                    <div class="bent-stripe2"></div>
+                    <div class="bent-stripe3"></div>
+                    <div class="bent-stripe4"></div>
+                    <div class="howtobuy-box">
+                        <h3> <span class="number">1</span> Get Trust Wallet</h3>
+                        <p class="py-3">Download <span class="text-primary">Trust Wallet</span> from the Google Play/App
+                            Store then open the app and
+                            finish the wallet creation setup and don't forget to type your recovery phrases somewhere!
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-7 offset-0 offset-sm-5 animated-nodelay animated">
+                    <div class="howtobuy-box">
+                        <h3> <span class="number">2</span>Send BNB to Trust Wallet</h3>
+                        <p class="py-3">Send BNB from an exchange like Binance or deposit your BNB directly with credit
+                            card in Trust Wallet.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-7 animated-nodelay animated">
+                    <div class="howtobuy-box">
+                        <h3> <span class="number">3</span> Go to PancakeSwap</h3>
+                        <p class="py-3">Press the DApps button in Trust Wallet and find PancakeSwap here.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-7 offset-0 offset-sm-5 top animated-nodelay animated">
+                    <div class="howtobuy-box">
+                        <h3> <span class="number">4</span> Swap your BNB for SPXI</h3>
+                        <p class="py-3" style="word-break: break-all;">Set your slippage to 10% and paste our contract
+                            address here
+                            <span class="text-primary d-block"
+                                style="font-weight:600;">0x314B65d82B7810bFa746Bd3D8f3E0FeDC9409E10</span> and swap your
+                            BNB for SPXI.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer-07">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-12 text-center">
+                    <p class="menu">
+                        <a href="#">Home</a>
+                        <a href="#tokenomics">Tokenomics</a>
+                        <a href="#section-4">Roadmap</a>
+                        <a href="#section-5">How To Buy</a>
+                        <a href="#section-6">Socials</a>
+                    </p>
+                    <ul class="ftco-footer-social p-0">
+                        <li class="ftco-animate">
+                            <a href="#" target="_blank"><img src="assets/images/tw.png" class="rounded-circle logo-footer"></a>
+                        </li>
+                        <li class="ftco-animate">
+                            <a href="#" target="_blank"><img src="assets/images/ds.png" class="rounded-circle logo-footer"></a>
+                        </li>
+                        <li class="ftco-animate">
+                            <a href="#" target="_blank"><img src="assets/images/tl.png" class="rounded-circle logo-footer"></a>
+                        </li>
+                        <li class="ftco-animate">
+                            <a href="#" target="_blank"><img src="assets/images/ig.png" class="rounded-circle logo-footer"></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-12 text-center">
+                    <p class="copyright">
+                        Our token &copy; 2021 All rights reserved | Made with love by our team
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        let toggler = document.getElementsByClassName("navbar-toggler")[0];
+        toggler.addEventListener("click", e => {
+            document.getElementsByClassName("navbar")[0].classList.add("clicked");
+        })
+        let elementsArray = document.querySelectorAll(".animated");
+        window.addEventListener('scroll', fadeIn);
+
+        function fadeIn() {
+            for (var i = 0; i < elementsArray.length; i++) {
+                var elem = elementsArray[i]
+                var distInView = elem.getBoundingClientRect().top - window.innerHeight + 20;
+                if (distInView < 0) {
+                    elem.classList.add("section-appear");
+                } else {
+                    elem.classList.remove("section-appear");
+                }
+            }
+        }
+
+        fadeIn();
+    </script>
+</body>
+
+</html>

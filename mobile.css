@@ -1,0 +1,316 @@
+@media only screen and (max-width:1600px) {
+    .asd {
+        left: 100px;
+        width: 100%;
+    }
+
+    .tokenomics-box-3 {
+        margin-right: 0;
+    }
+
+    .tokenomics-box-3 .tokenomics-box {
+        margin-right: -20%;
+    }
+
+    .bullet {
+        width: 650px;
+    }
+
+    .rocket-dog {
+        right: 5%;
+    }
+}
+
+@media only screen and (max-width:1350px) {
+    .asd {
+        left: 100px;
+        width: 80%;
+    }
+
+    #hero {
+        background-position: right;
+    }
+
+    .decoration-1 {
+        right: 0;
+    }
+}
+
+@media only screen and (max-width:1200px) {
+    .bullet {
+        width: 500px;
+    }
+
+    .rocket-dog {
+        right: 0;
+    }
+    .main-text {
+        font-size: 2.5em;
+    }
+}
+
+@media only screen and (max-width:991px) {
+    .howtobuy-box {
+        top: -50px;
+        margin: 2.5em auto;
+    }
+
+    #hero {
+        background-position: center;
+    }
+
+    .asd,
+    .decoration-1 {
+        display: none;
+    }
+
+    .tokenomics-box-2 {
+        margin: 0 !important;
+    }
+
+    .container-roadmap {
+        max-width: none;
+    }
+
+    .bullet {
+        width: 500px;
+    }
+
+    .rocket-dog {
+        right: 0;
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .dog-image-footer {
+        max-width: 500px;
+    }
+
+    .social-media-1 {
+        right: 0;
+        bottom: 100px;
+    }
+
+    .social-media-2 {
+        left: 0;
+        top: 0px;
+    }
+
+    .social-media-3 {
+        right: 0;
+        top: 0;
+    }
+
+    .social-media-4 {
+        left: 5%;
+        bottom: 100px;
+    }
+
+    .howtobuy-box {
+        margin: 1em auto;
+    }
+
+    .tokenomics-box {
+        margin: 50px auto;
+    }
+
+    .tokenomics-box-3 .tokenomics-box {
+        margin: 0 auto;
+    }
+
+    .straight-line {
+        display: none;
+    }
+
+    .horizontal-line-1,
+    .horizontal-line-2,
+    .horizontal-line-3,
+    .horizontal-line-4 {
+        width: 40%;
+    }
+
+    .horizontal-line-1,
+    .horizontal-line-3 {
+        left: 60%;
+    }
+
+    .horizontal-line-2,
+    .horizontal-line-4 {
+        right: 60%;
+    }
+
+    .roadmap-box:hover {
+        margin-top: -5px;
+    }
+
+    .dog-image {
+        position: absolute;
+        opacity: 0.5;
+        left: 0;
+        right: 0;
+        width: 100%;
+    }
+
+    .bullet {
+        width: 90%;
+    }
+
+    .bent-stripe3 {
+        height: 400px;
+    }
+
+}
+
+@media only screen and (max-width:600px) {
+    .banner {
+        width: 90%;
+        margin: 0 auto;
+    }
+    .cf {
+        width: 100%;
+    }
+
+    .horizontal-line-1,
+    .horizontal-line-2,
+    .horizontal-line-3,
+    .horizontal-line-4,
+    .horizontal-line-5 {
+        display: none;
+    }
+
+    .rocket-dog {
+        margin-top: 70px;
+    }
+    .main-text {
+        font-size: 2em;
+    }
+
+}
+
+@media only screen and (max-width:575px) {
+    .social-media-1 {
+        right: 0;
+        bottom: 0px;
+    }
+
+    .social-media-2 {
+        left: 0;
+        top: 0px;
+    }
+
+    .social-media-3 {
+        right: 0;
+        top: 0;
+    }
+
+    .social-media-4 {
+        left: 0;
+        bottom: 0px;
+    }
+    .howtobuy-box {
+        margin: 5em auto;
+    }
+
+    .bent-stripe,
+    .bent-stripe2,
+    .bent-stripe3,
+    .bent-stripe4 {
+        width: 1px;
+        left: 0;
+        margin: 0 auto !important;
+        right: 0;
+        height: 400px;
+    }
+
+    .bent-stripe {
+        top: 200px;
+    }
+
+    .bent-stripe2 {
+        top: 640px;
+    }
+
+    .bent-stripe3 {
+        top: 900px;
+    }
+
+    .bent-stripe4 {
+        top: 1050px;
+    }
+
+    .bent-stripe::before,
+    .bent-stripe2::before,
+    .bent-stripe3::before,
+    .bent-stripe4::before {
+        top: 40%;
+        left: -15px;
+    }
+
+    .bent-stripe::before,
+    .bent-stripe4::before {
+        left: -10px;
+    }
+
+}
+
+@media only screen and (max-width:450px) {
+    .rocket-dog {
+        margin-top: 100px;
+    }
+
+    .tokenomics-box {
+        width: 100%;
+    }
+
+    .bent-stripe {
+        top: 260px;
+    }
+
+    .bent-stripe2 {
+        top: 750px;
+    }
+
+    .bent-stripe3 {
+        top: 1000px;
+    }
+
+    .bent-stripe4 {
+        top: 1220px;
+    }
+}
+
+@media only screen and (max-width:390px) {
+    .bent-stripe {
+        top: 280px;
+    }
+
+    .bent-stripe2 {
+        top: 790px;
+    }
+
+    .bent-stripe3 {
+        top: 1000px;
+    }
+
+    .bent-stripe4 {
+        top: 1300px;
+    }
+}
+
+@media only screen and (max-width:370px) {
+    .bent-stripe {
+        top: 300px;
+    }
+
+    .bent-stripe2 {
+        top: 830px;
+    }
+
+    .bent-stripe3 {
+        top: 1060px;
+    }
+
+    .bent-stripe4 {
+        top: 1380px;
+    }
+}
